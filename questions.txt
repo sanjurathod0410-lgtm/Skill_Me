@@ -1,0 +1,10 @@
+What is the capital of France?|Paris
+Which keyword is used to define a function in Python?|def
+What does CPU stand for?|Central Processing Unit
+Which data type stores key-value pairs in Python?|dictionary
+What is 7 multiplied by 8?|56
+Which planet is closest to the Sun?|Mercury
+What symbol is used for single-line comments in Python?|#
+What does HTML stand for?|HyperText Markup Language
+Which method removes whitespace from both ends of a string in Python?|strip
+What is the boiling point of water in Celsius?|100
