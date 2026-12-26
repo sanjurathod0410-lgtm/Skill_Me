@@ -1,0 +1,33 @@
+{
+  "Python Basics": [
+    {
+      "text": "Which keyword is used to define a function in Python?",
+      "answer": "def"
+    },
+    {
+      "text": "Which data type is immutable in Python?",
+      "choices": ["list", "dict", "tuple", "set"],
+      "answer": "C"
+    },
+    {
+      "text": "What does len({'a': 1, 'b': 2}) return?",
+      "answer": "2"
+    }
+  ],
+  "DBMS": [
+    {
+      "text": "What does ACID stand for in database systems?",
+      "choices": [
+        "Atomicity, Consistency, Isolation, Durability",
+        "Accuracy, Consistency, Integrity, Durability",
+        "Atomicity, Concurrency, Isolation, Dependency",
+        "Access, Control, Integrity, Durability"
+      ],
+      "answer": "A"
+    },
+    {
+      "text": "Which SQL clause is used to filter grouped records?",
+      "answer": "HAVING"
+    }
+  ]
+}
